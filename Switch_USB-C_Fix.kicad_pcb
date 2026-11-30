@@ -144,6 +144,7 @@
 		(property "Reference" "J1"
 			(at 0 -6.36 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7685dec7-a441-4803-b5e8-011c3e5c91dd")
 			(effects
 				(font
@@ -153,8 +154,9 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle"
-			(at 0 6.14 0)
+			(at 6.63 5.66 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "0c30938d-8569-4f20-9618-aca78504ed05")
 			(effects
 				(font
@@ -194,17 +196,6 @@
 		(sheetname "/")
 		(sheetfile "Switch_USB-C_Fix.kicad_sch")
 		(attr smd)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "9704aafc-7e78-4a57-95b1-75383e3c142f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-			)
-		)
 		(pad "A1" smd rect
 			(at -2.75 -5.02)
 			(size 0.3 0.7)
@@ -988,7 +979,7 @@
 		(layer "User.1")
 		(uuid "097aa086-2a18-4677-a693-462f1df83d08")
 	)
-	(gr_text "Made by \nAnercomp 2025"
+	(gr_text "Made by \nAnercomp 2026"
 		(at 129.65 110.75 0)
 		(layer "F.SilkS")
 		(uuid "31bc1109-c3c4-44b9-82d8-f5b0b726b12e")
